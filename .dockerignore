@@ -1,0 +1,10 @@
+.git
+.gitignore
+.venv
+__pycache__
+*.pyc
+output
+report.md
+screenshots
+README.md
+ЗАДАНИЕ.md

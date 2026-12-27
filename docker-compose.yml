@@ -1,0 +1,7 @@
+services:
+  organizer-field-files:
+    build: .
+    container_name: organizer-field-files
+    ports:
+      - "8105:8000"
+    restart: unless-stopped
