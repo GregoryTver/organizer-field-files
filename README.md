@@ -46,6 +46,16 @@ python organize.py
 Нужен Python 3.10+. Результат: копии в `output/`, отчёт `report.md` в корне
 проекта. Папки назначения создаются автоматически.
 
+Что выводит консоль (реальный вывод двух прогонов подряд):
+
+```
+$ python organize.py
+Готово: 7 скопирован, 0 пропущен, 0 конфликт. Отчёт: report.md
+
+$ python organize.py
+Готово: 0 скопирован, 7 пропущен, 0 конфликт. Отчёт: report.md
+```
+
 ## Запуск в Docker
 
 ```
@@ -91,6 +101,8 @@ docker exec organizer-field-files sh -c "cp demo/alternate-heron.jpg output/phot
 | `output/`, `report.md` | Результаты прогона — создаются программой, в Git не входят (см. `.gitignore`) |
 
 ## Как это выглядит
+
+![До первого прогона: свежая копия — раскладки ещё нет](screenshots/00-before-run.png)
 
 ![Первый прогон: семь файлов разложены, отчёт со статусами](screenshots/01-first-run.png)
 
